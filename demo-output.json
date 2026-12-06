@@ -1,0 +1,32 @@
+{
+  "utid": 7,
+  "observed_ns": 18000000,
+  "incomplete_rows_not_counted": 1,
+  "states": {
+    "running": {
+      "total_ns": 3000000,
+      "longest_ns": 2000000,
+      "slices": 2
+    },
+    "runnable": {
+      "total_ns": 9000000,
+      "longest_ns": 8000000,
+      "slices": 2
+    },
+    "sleeping": {
+      "total_ns": 4000000,
+      "longest_ns": 4000000,
+      "slices": 1
+    },
+    "uninterruptible": {
+      "total_ns": 2000000,
+      "longest_ns": 2000000,
+      "slices": 1
+    },
+    "other": {
+      "total_ns": 0,
+      "longest_ns": 0,
+      "slices": 0
+    }
+  }
+}
